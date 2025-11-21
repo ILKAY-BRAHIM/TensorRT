@@ -1,0 +1,13 @@
+build/
+/demo/BERT/models
+/demo/BERT/engines
+/demo/BERT/squad/*.json
+/docker/jetpack_files/*
+*.nvmk
+*.sln
+*.vcxproj
+externals/
+**/.DS_Store
+
+docker/TensorRT-10.9.0.34.Linux.x86_64-gnu.cuda-12.8.tar.gz
+docker/TensorRT-10.9.0.34/
